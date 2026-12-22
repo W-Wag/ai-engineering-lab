@@ -1,0 +1,19 @@
+{
+  "name": "estudo-21.1-concorrencia-leases",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "executar": "tsx src/executar.ts",
+    "investigar": "tsx src/investigacao/investigar.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.2",
+    "tsx": "^4.0.0",
+    "typescript": "^6.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
