@@ -1,0 +1,8 @@
+{
+  "requisitos": { "taxaAprovacaoMinima": 0.8, "p95MaximoMs": 9000 },
+  "modelos": [
+    { "id": "lira", "preco": { "entradaPorMilhao": 3, "saidaPorMilhao": 15 } },
+    { "id": "orion", "preco": { "entradaPorMilhao": 0.4, "saidaPorMilhao": 1.6 } },
+    { "id": "vega", "preco": { "entradaPorMilhao": 1, "saidaPorMilhao": 4 } }
+  ]
+}
